@@ -34,6 +34,9 @@ Os dados são extraídos via APIs, repositórios públicos e técnicas de *web s
 | [**DPI**](https://data.iadb.org/dataset/the-database-of-political-institutions-dpi-2023) | Banco Interamericano de Desenvolvimento (BID) | Fragmentação do poder político, composição partidária e mecanismos de *checks and balances*. |
 | [**CPI**](https://www.transparency.org/en/cpi/2025) | Transparency International | Índice de percepção da corrupção no setor público (*variável dependente*). |
 | [**WGI**](https://www.worldbank.org/en/publication/worldwide-governance-indicators) | Banco Mundial | Governança, controle da corrupção e qualidade institucional. |
+| [**QoG**](https://www.gu.se/en/quality-government/qog-data/data-downloads/standard-dataset) | Universidade de Gotemburgo (QoG Institute) | Painel consolidado (país × ano) que integra indicadores políticos, institucionais e socioeconômicos de diversas bases (V-Dem, DPI, WGI, CPI, WDI, PNUD, IBP e RSF). |
+| [**Open Budget Survey**](https://internationalbudget.org/open-budget-survey/) | International Budget Partnership (IBP) | Transparência orçamentária, participação pública e capacidade de fiscalização fiscal dos governos. |
+| [**World Press Freedom Index**](https://rsf.org/en/index) | Repórteres Sem Fronteiras (RSF) | Liberdade de imprensa como medida de fiscalização externa e *accountability* institucional. |
 
 ### 2. Variáveis de Controle e Desdobramentos (Macroeconomia e Sociedade)
 
