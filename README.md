@@ -88,11 +88,11 @@ O desenvolvimento do projeto está organizado em cinco fases, integrando a metod
 
 | Fase | Período Estimado | Atividades Principais | Entregáveis no Repositório |
 | :--- | :--- | :--- | :--- |
-| **1. Estruturação e Coleta** | Nov/2026 – Dez/2026 | Definição do recorte temporal e de países; download das bases brutas (QoG, IBP, RSF e controles); documentação das variáveis selecionadas. | `data/raw/`, `references/` e `README.md` |
+| **1. Estruturação e Coleta** | Dez/2026 | Definição do recorte temporal e de países; download das bases brutas (QoG, IBP, RSF e controles); documentação das variáveis selecionadas. | `data/raw/`, `references/` e `README.md` |
 | **2. Tratamento e Integração** | Dez/2026 – Jan/2027 | Limpeza, padronização de códigos de país (`ISO-3`) e escalas (ex.: ajuste de escala do RSF), tratamento de *missing values* e consolidação do painel. | `src/data/`, `data/interim/` e `data/processed/` |
 | **3. EDA e Inferência Estatística** | Jan/2027 | Análise exploratória, visualizações de tendências, testes de correlação, `VIF`, estacionariedade (`ADF`/`KPSS`) e causalidade de Granger. | `notebooks/` |
 | **4. Modelagem e Validação** | Jan/2027 – Fev/2027 | Estimação dos modelos econométricos (painel, polinomial, `GAM`) e de *Machine Learning* (`Random Forest`, `Gradient Boosting`), validação *out-of-sample* e análise de desdobramentos macro/sociais. | `src/model/` e `models/` |
-| **5. Visualização e Apresentação** | Fev/2027 – Mar/2027 | Construção do aplicativo interativo em Streamlit, consolidação dos resultados, revisão da documentação e ensaio da apresentação final. | `app.py`, `src/deployment/` e `docs/` |
+| **5. Síntese e Apresentação** | Fev/2027 – Mar/2027 | Geração dos gráficos e tabelas finais, interpretação consolidada dos resultados, revisão da documentação e preparação dos slides da apresentação. | `src/visualization/` e `docs/` |
 
 ## Referências Bibliográficas
 
